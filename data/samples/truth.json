@@ -1,0 +1,1094 @@
+{
+ "invoice_000.jpg": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-4043",
+   "invoice_date": "2025-02-07",
+   "due_date": "2025-02-21",
+   "seller": "Harbor Coffee Roasters",
+   "buyer": "Cedar & Stone Builders",
+   "currency": "GBP",
+   "subtotal": 1276.05,
+   "tax": 0.0,
+   "total": 1276.05,
+   "line_items": [
+    {
+     "description": "Safety helmets",
+     "quantity": 1,
+     "unit_price": 14.75,
+     "amount": 14.75
+    },
+    {
+     "description": "Printer paper A4, 5 reams",
+     "quantity": 2,
+     "unit_price": 18.5,
+     "amount": 37.0
+    },
+    {
+     "description": "USB-C dock",
+     "quantity": 7,
+     "unit_price": 79.9,
+     "amount": 559.3
+    },
+    {
+     "description": "Data analysis consulting (hour)",
+     "quantity": 7,
+     "unit_price": 95.0,
+     "amount": 665.0
+    }
+   ]
+  },
+  "text": "HARBOR COFFEE ROASTERS\n48 Harbour Street, Giza\nVAT ID: EU163469421\n\nINVOICE\nInvoice number: INV-2025-4043\nInvoice date: 2025-02-07\nDue date: 2025-02-21\n\nBill to:\nCedar & Stone Builders\n48 Harbour Street, Lyon\n\nDescription | Qty | Unit price | Amount\nSafety helmets | 1 | £14.75 | £14.75\nPrinter paper A4, 5 reams | 2 | £18.50 | £37.00\nUSB-C dock | 7 | £79.90 | £559.30\nData analysis consulting (hour) | 7 | £95.00 | £665.00\n\nSubtotal: £1,276.05\nVAT (0%): £0.00\nTotal due: £1,276.05\n\nPayment terms: 14 days. IBAN: EG794103630817088549688\nQuestions: billing@harbor.example"
+ },
+ "invoice_001.jpg": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-9279",
+   "invoice_date": "2025-04-24",
+   "due_date": "2025-05-08",
+   "seller": "Northwind Supplies Ltd",
+   "buyer": "Riverbend Catering Co",
+   "currency": "GBP",
+   "subtotal": 4750.0,
+   "tax": 665.0,
+   "total": 5415.0,
+   "line_items": [
+    {
+     "description": "Network switch 24-port",
+     "quantity": 9,
+     "unit_price": 240.0,
+     "amount": 2160.0
+    },
+    {
+     "description": "Website maintenance (month)",
+     "quantity": 2,
+     "unit_price": 350.0,
+     "amount": 700.0
+    },
+    {
+     "description": "Office chair, ergonomic",
+     "quantity": 10,
+     "unit_price": 189.0,
+     "amount": 1890.0
+    }
+   ]
+  },
+  "text": "NORTHWIND SUPPLIES LTD\n7 Market Square, Alexandria\nVAT ID: EU724488420\n\nINVOICE\nInvoice number: INV-2025-9279\nInvoice date: 2025-04-24\nDue date: 2025-05-08\n\nBill to:\nRiverbend Catering Co\n230 Nile Corniche, Manchester\n\nDescription | Qty | Unit price | Amount\nNetwork switch 24-port | 9 | £240.00 | £2,160.00\nWebsite maintenance (month) | 2 | £350.00 | £700.00\nOffice chair, ergonomic | 10 | £189.00 | £1,890.00\n\nSubtotal: £4,750.00\nVAT (14%): £665.00\nTotal due: £5,415.00\n\nPayment terms: 14 days. IBAN: EG940207585234866222546\nQuestions: billing@northwind.example"
+ },
+ "invoice_002.jpg": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-1441",
+   "invoice_date": "2025-09-12",
+   "due_date": "2025-11-11",
+   "seller": "Bluefield Analytics GmbH",
+   "buyer": "Riverbend Catering Co",
+   "currency": "EUR",
+   "subtotal": 4098.0,
+   "tax": 204.9,
+   "total": 4302.9,
+   "line_items": [
+    {
+     "description": "Delivery and handling",
+     "quantity": 5,
+     "unit_price": 35.0,
+     "amount": 175.0
+    },
+    {
+     "description": "Safety helmets",
+     "quantity": 4,
+     "unit_price": 14.75,
+     "amount": 59.0
+    },
+    {
+     "description": "Software licence (annual)",
+     "quantity": 3,
+     "unit_price": 1200.0,
+     "amount": 3600.0
+    },
+    {
+     "description": "Coffee beans 1 kg",
+     "quantity": 12,
+     "unit_price": 22.0,
+     "amount": 264.0
+    }
+   ]
+  },
+  "text": "BLUEFIELD ANALYTICS GMBH\n5 Industrial Park, Milan\nVAT ID: EU468804211\n\nINVOICE\nInvoice number: INV-2025-1441\nInvoice date: 12/09/2025\nDue date: 11/11/2025\n\nBill to:\nRiverbend Catering Co\n66 Tahrir Street, Rotterdam\n\nDescription | Qty | Unit price | Amount\nDelivery and handling | 5 | €35.00 | €175.00\nSafety helmets | 4 | €14.75 | €59.00\nSoftware licence (annual) | 3 | €1,200.00 | €3,600.00\nCoffee beans 1 kg | 12 | €22.00 | €264.00\n\nSubtotal: €4,098.00\nVAT (5%): €204.90\nTotal due: €4,302.90\n\nPayment terms: 60 days. IBAN: EG191868010949655182588\nQuestions: billing@bluefield.example"
+ },
+ "invoice_003.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-7574",
+   "invoice_date": "2025-06-25",
+   "due_date": "2025-07-25",
+   "seller": "Bluefield Analytics GmbH",
+   "buyer": "Summit Office Furniture",
+   "currency": "GBP",
+   "subtotal": 3681.0,
+   "tax": 736.2,
+   "total": 4417.2,
+   "line_items": [
+    {
+     "description": "Website maintenance (month)",
+     "quantity": 6,
+     "unit_price": 350.0,
+     "amount": 2100.0
+    },
+    {
+     "description": "Printer paper A4, 5 reams",
+     "quantity": 12,
+     "unit_price": 18.5,
+     "amount": 222.0
+    },
+    {
+     "description": "Toner cartridge black",
+     "quantity": 6,
+     "unit_price": 64.0,
+     "amount": 384.0
+    },
+    {
+     "description": "USB-C dock",
+     "quantity": 10,
+     "unit_price": 79.9,
+     "amount": 799.0
+    },
+    {
+     "description": "Coffee beans 1 kg",
+     "quantity": 8,
+     "unit_price": 22.0,
+     "amount": 176.0
+    }
+   ]
+  },
+  "text": "BLUEFIELD ANALYTICS GMBH\n48 Harbour Street, Alexandria\nVAT ID: EU389845088\n\nINVOICE\nInvoice number: INV-2025-7574\nInvoice date: 25/06/2025\nDue date: 25/07/2025\n\nBill to:\nSummit Office Furniture\n66 Tahrir Street, Alexandria\n\nDescription | Qty | Unit price | Amount\nWebsite maintenance (month) | 6 | £350.00 | £2,100.00\nPrinter paper A4, 5 reams | 12 | £18.50 | £222.00\nToner cartridge black | 6 | £64.00 | £384.00\nUSB-C dock | 10 | £79.90 | £799.00\nCoffee beans 1 kg | 8 | £22.00 | £176.00\n\nSubtotal: £3,681.00\nVAT (20%): £736.20\nTotal due: £4,417.20\n\nPayment terms: 30 days. IBAN: EG925144248334717290507\nQuestions: billing@bluefield.example"
+ },
+ "invoice_004.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-8188",
+   "invoice_date": "2025-07-17",
+   "due_date": "2025-08-31",
+   "seller": "Lumen Health Clinic",
+   "buyer": "Atlas Engineering BV",
+   "currency": "GBP",
+   "subtotal": 325.0,
+   "tax": 0.0,
+   "total": 325.0,
+   "line_items": [
+    {
+     "description": "Delivery and handling",
+     "quantity": 3,
+     "unit_price": 35.0,
+     "amount": 105.0
+    },
+    {
+     "description": "Coffee beans 1 kg",
+     "quantity": 10,
+     "unit_price": 22.0,
+     "amount": 220.0
+    }
+   ]
+  },
+  "text": "LUMEN HEALTH CLINIC\n12 Garden Road, Lyon\nVAT ID: EU924883888\n\nINVOICE\nInvoice number: INV-2025-8188\nInvoice date: 17 July 2025\nDue date: 31 August 2025\n\nBill to:\nAtlas Engineering BV\n5 Industrial Park, Berlin\n\nDescription | Qty | Unit price | Amount\nDelivery and handling | 3 | £35.00 | £105.00\nCoffee beans 1 kg | 10 | £22.00 | £220.00\n\nSubtotal: £325.00\nVAT (0%): £0.00\nTotal due: £325.00\n\nPayment terms: 45 days. IBAN: EG565736289270169428454\nQuestions: billing@lumen.example"
+ },
+ "invoice_005.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-3880",
+   "invoice_date": "2025-08-18",
+   "due_date": "2025-10-17",
+   "seller": "Pinecrest Software Inc",
+   "buyer": "Delta Print Works",
+   "currency": "EUR",
+   "subtotal": 7837.4,
+   "tax": 1489.11,
+   "total": 9326.51,
+   "line_items": [
+    {
+     "description": "Office chair, ergonomic",
+     "quantity": 12,
+     "unit_price": 189.0,
+     "amount": 2268.0
+    },
+    {
+     "description": "Website maintenance (month)",
+     "quantity": 7,
+     "unit_price": 350.0,
+     "amount": 2450.0
+    },
+    {
+     "description": "USB-C dock",
+     "quantity": 6,
+     "unit_price": 79.9,
+     "amount": 479.4
+    },
+    {
+     "description": "Network switch 24-port",
+     "quantity": 11,
+     "unit_price": 240.0,
+     "amount": 2640.0
+    }
+   ]
+  },
+  "text": "PINECREST SOFTWARE INC\n7 Market Square, Alexandria\nVAT ID: EU289212348\n\nINVOICE\nInvoice number: INV-2025-3880\nInvoice date: 18/08/2025\nDue date: 17/10/2025\n\nBill to:\nDelta Print Works\n7 Market Square, Lyon\n\nDescription | Qty | Unit price | Amount\nOffice chair, ergonomic | 12 | €189.00 | €2,268.00\nWebsite maintenance (month) | 7 | €350.00 | €2,450.00\nUSB-C dock | 6 | €79.90 | €479.40\nNetwork switch 24-port | 11 | €240.00 | €2,640.00\n\nSubtotal: €7,837.40\nVAT (19%): €1,489.11\nTotal due: €9,326.51\n\nPayment terms: 60 days. IBAN: EG104304291062942567561\nQuestions: billing@pinecrest.example"
+ },
+ "invoice_006.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-8545",
+   "invoice_date": "2025-05-25",
+   "due_date": "2025-06-08",
+   "seller": "Delta Print Works",
+   "buyer": "Riverbend Catering Co",
+   "currency": "USD",
+   "subtotal": 4431.0,
+   "tax": 221.55,
+   "total": 4652.55,
+   "line_items": [
+    {
+     "description": "Website maintenance (month)",
+     "quantity": 10,
+     "unit_price": 350.0,
+     "amount": 3500.0
+    },
+    {
+     "description": "USB-C dock",
+     "quantity": 10,
+     "unit_price": 79.9,
+     "amount": 799.0
+    },
+    {
+     "description": "Coffee beans 1 kg",
+     "quantity": 6,
+     "unit_price": 22.0,
+     "amount": 132.0
+    }
+   ]
+  },
+  "text": "DELTA PRINT WORKS\n12 Garden Road, Milan\nVAT ID: EU937485860\n\nINVOICE\nInvoice number: INV-2025-8545\nInvoice date: 25 May 2025\nDue date: 08 June 2025\n\nBill to:\nRiverbend Catering Co\n18 Mill Lane, Giza\n\nDescription | Qty | Unit price | Amount\nWebsite maintenance (month) | 10 | $350.00 | $3,500.00\nUSB-C dock | 10 | $79.90 | $799.00\nCoffee beans 1 kg | 6 | $22.00 | $132.00\n\nSubtotal: $4,431.00\nVAT (5%): $221.55\nTotal due: $4,652.55\n\nPayment terms: 14 days. IBAN: EG217950695554599320068\nQuestions: billing@delta.example"
+ },
+ "invoice_007.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-0103",
+   "invoice_date": "2025-04-08",
+   "due_date": "2025-04-22",
+   "seller": "Delta Print Works",
+   "buyer": "Atlas Engineering BV",
+   "currency": "GBP",
+   "subtotal": 2164.0,
+   "tax": 0.0,
+   "total": 2164.0,
+   "line_items": [
+    {
+     "description": "Delivery and handling",
+     "quantity": 6,
+     "unit_price": 35.0,
+     "amount": 210.0
+    },
+    {
+     "description": "Office chair, ergonomic",
+     "quantity": 10,
+     "unit_price": 189.0,
+     "amount": 1890.0
+    },
+    {
+     "description": "Toner cartridge black",
+     "quantity": 1,
+     "unit_price": 64.0,
+     "amount": 64.0
+    }
+   ]
+  },
+  "text": "DELTA PRINT WORKS\n7 Market Square, Alexandria\nVAT ID: EU490423179\n\nINVOICE\nInvoice number: INV-2025-0103\nInvoice date: 2025-04-08\nDue date: 2025-04-22\n\nBill to:\nAtlas Engineering BV\n12 Garden Road, Alexandria\n\nDescription | Qty | Unit price | Amount\nDelivery and handling | 6 | £35.00 | £210.00\nOffice chair, ergonomic | 10 | £189.00 | £1,890.00\nToner cartridge black | 1 | £64.00 | £64.00\n\nSubtotal: £2,164.00\nVAT (0%): £0.00\nTotal due: £2,164.00\n\nPayment terms: 14 days. IBAN: EG823259068832950796087\nQuestions: billing@delta.example"
+ },
+ "invoice_008.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-4437",
+   "invoice_date": "2025-11-05",
+   "due_date": "2025-12-20",
+   "seller": "Pinecrest Software Inc",
+   "buyer": "Cedar & Stone Builders",
+   "currency": "EGP",
+   "subtotal": 6786.05,
+   "tax": 950.05,
+   "total": 7736.1,
+   "line_items": [
+    {
+     "description": "Toner cartridge black",
+     "quantity": 8,
+     "unit_price": 64.0,
+     "amount": 512.0
+    },
+    {
+     "description": "Software licence (annual)",
+     "quantity": 5,
+     "unit_price": 1200.0,
+     "amount": 6000.0
+    },
+    {
+     "description": "Delivery and handling",
+     "quantity": 2,
+     "unit_price": 35.0,
+     "amount": 70.0
+    },
+    {
+     "description": "Safety helmets",
+     "quantity": 3,
+     "unit_price": 14.75,
+     "amount": 44.25
+    },
+    {
+     "description": "USB-C dock",
+     "quantity": 2,
+     "unit_price": 79.9,
+     "amount": 159.8
+    }
+   ]
+  },
+  "text": "PINECREST SOFTWARE INC\n66 Tahrir Street, Berlin\nVAT ID: EU654409968\n\nINVOICE\nInvoice number: INV-2025-4437\nInvoice date: 05 November 2025\nDue date: 20 December 2025\n\nBill to:\nCedar & Stone Builders\n12 Garden Road, Lyon\n\nDescription | Qty | Unit price | Amount\nToner cartridge black | 8 | EGP 64.00 | EGP 512.00\nSoftware licence (annual) | 5 | EGP 1,200.00 | EGP 6,000.00\nDelivery and handling | 2 | EGP 35.00 | EGP 70.00\nSafety helmets | 3 | EGP 14.75 | EGP 44.25\nUSB-C dock | 2 | EGP 79.90 | EGP 159.80\n\nSubtotal: EGP 6,786.05\nVAT (14%): EGP 950.05\nTotal due: EGP 7,736.10\n\nPayment terms: 45 days. IBAN: EG726304241183707351635\nQuestions: billing@pinecrest.example"
+ },
+ "invoice_009.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-3754",
+   "invoice_date": "2025-11-26",
+   "due_date": "2025-12-10",
+   "seller": "Harbor Coffee Roasters",
+   "buyer": "Cedar & Stone Builders",
+   "currency": "EUR",
+   "subtotal": 5908.6,
+   "tax": 827.2,
+   "total": 6735.8,
+   "line_items": [
+    {
+     "description": "USB-C dock",
+     "quantity": 4,
+     "unit_price": 79.9,
+     "amount": 319.6
+    },
+    {
+     "description": "Coffee beans 1 kg",
+     "quantity": 9,
+     "unit_price": 22.0,
+     "amount": 198.0
+    },
+    {
+     "description": "Office chair, ergonomic",
+     "quantity": 9,
+     "unit_price": 189.0,
+     "amount": 1701.0
+    },
+    {
+     "description": "Catering for 20 people",
+     "quantity": 9,
+     "unit_price": 410.0,
+     "amount": 3690.0
+    }
+   ]
+  },
+  "text": "HARBOR COFFEE ROASTERS\n230 Nile Corniche, Lyon\nVAT ID: EU978678309\n\nINVOICE\nInvoice number: INV-2025-3754\nInvoice date: 26 November 2025\nDue date: 10 December 2025\n\nBill to:\nCedar & Stone Builders\n18 Mill Lane, Lyon\n\nDescription | Qty | Unit price | Amount\nUSB-C dock | 4 | €79.90 | €319.60\nCoffee beans 1 kg | 9 | €22.00 | €198.00\nOffice chair, ergonomic | 9 | €189.00 | €1,701.00\nCatering for 20 people | 9 | €410.00 | €3,690.00\n\nSubtotal: €5,908.60\nVAT (14%): €827.20\nTotal due: €6,735.80\n\nPayment terms: 14 days. IBAN: EG681397815389967995697\nQuestions: billing@harbor.example"
+ },
+ "invoice_010.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-1419",
+   "invoice_date": "2025-08-30",
+   "due_date": "2025-10-14",
+   "seller": "Harbor Coffee Roasters",
+   "buyer": "Northwind Supplies Ltd",
+   "currency": "EUR",
+   "subtotal": 9909.0,
+   "tax": 1387.26,
+   "total": 11296.26,
+   "line_items": [
+    {
+     "description": "Software licence (annual)",
+     "quantity": 8,
+     "unit_price": 1200.0,
+     "amount": 9600.0
+    },
+    {
+     "description": "Safety helmets",
+     "quantity": 12,
+     "unit_price": 14.75,
+     "amount": 177.0
+    },
+    {
+     "description": "Coffee beans 1 kg",
+     "quantity": 6,
+     "unit_price": 22.0,
+     "amount": 132.0
+    }
+   ]
+  },
+  "text": "HARBOR COFFEE ROASTERS\n230 Nile Corniche, Alexandria\nVAT ID: EU343573855\n\nINVOICE\nInvoice number: INV-2025-1419\nInvoice date: 30 August 2025\nDue date: 14 October 2025\n\nBill to:\nNorthwind Supplies Ltd\n66 Tahrir Street, Lyon\n\nDescription | Qty | Unit price | Amount\nSoftware licence (annual) | 8 | €1,200.00 | €9,600.00\nSafety helmets | 12 | €14.75 | €177.00\nCoffee beans 1 kg | 6 | €22.00 | €132.00\n\nSubtotal: €9,909.00\nVAT (14%): €1,387.26\nTotal due: €11,296.26\n\nPayment terms: 45 days. IBAN: EG657172345355845891757\nQuestions: billing@harbor.example"
+ },
+ "invoice_011.pdf": {
+  "doc_type": "invoice",
+  "fields": {
+   "invoice_number": "INV-2025-5547",
+   "invoice_date": "2025-06-26",
+   "due_date": "2025-07-10",
+   "seller": "Riverbend Catering Co",
+   "buyer": "Nile Valley Trading",
+   "currency": "EUR",
+   "subtotal": 3085.0,
+   "tax": 586.15,
+   "total": 3671.15,
+   "line_items": [
+    {
+     "description": "Website maintenance (month)",
+     "quantity": 8,
+     "unit_price": 350.0,
+     "amount": 2800.0
+    },
+    {
+     "description": "Data analysis consulting (hour)",
+     "quantity": 3,
+     "unit_price": 95.0,
+     "amount": 285.0
+    }
+   ]
+  },
+  "text": "RIVERBEND CATERING CO\n48 Harbour Street, Giza\nVAT ID: EU597314843\n\nINVOICE\nInvoice number: INV-2025-5547\nInvoice date: June 26, 2025\nDue date: July 10, 2025\n\nBill to:\nNile Valley Trading\n18 Mill Lane, Alexandria\n\nDescription | Qty | Unit price | Amount\nWebsite maintenance (month) | 8 | €350.00 | €2,800.00\nData analysis consulting (hour) | 3 | €95.00 | €285.00\n\nSubtotal: €3,085.00\nVAT (19%): €586.15\nTotal due: €3,671.15\n\nPayment terms: 14 days. IBAN: EG287397817697007593410\nQuestions: billing@riverbend.example"
+ },
+ "receipt_000.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Corner Market",
+   "date": "2025-03-19",
+   "total": 38.18,
+   "currency": "EUR",
+   "payment_method": "Card"
+  },
+  "text": "Corner Market\n18 Mill Lane\nTel 992 4191\n\n19/03/2025  21:55\nReceipt #37661\n\nNotebook  €9.97\nWater 1.5L  €7.92\nNotebook  €8.40\nApples 1kg  €3.14\nWater 1.5L  €1.72\nCroissant  €7.03\n\nTOTAL  €38.18\nPaid by: Card\nThank you for your visit!"
+ },
+ "receipt_001.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Harbor Coffee Roasters",
+   "date": "2025-04-19",
+   "total": 35.06,
+   "currency": "EGP",
+   "payment_method": "Cash"
+  },
+  "text": "Harbor Coffee Roasters\n66 Tahrir Street\nTel 778 9466\n\n19/04/2025  14:52\nReceipt #75752\n\nBread  EGP 9.52\nApples 1kg  EGP 4.22\nPainkillers  EGP 10.26\nCappuccino  EGP 11.06\n\nTOTAL  EGP 35.06\nPaid by: Cash\nThank you for your visit!"
+ },
+ "receipt_002.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Corner Market",
+   "date": "2025-09-26",
+   "total": 45.86,
+   "currency": "USD",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "Corner Market\n66 Tahrir Street\nTel 903 2738\n\n26/09/2025  16:03\nReceipt #42570\n\nCappuccino  $10.66\nWater 1.5L  $7.89\nWater 1.5L  $3.31\nNotebook  $8.00\nCroissant  $7.34\nApples 1kg  $8.66\n\nTOTAL  $45.86\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_003.jpg": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Corner Market",
+   "date": "2025-01-22",
+   "total": 13.55,
+   "currency": "EGP",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "Corner Market\n230 Nile Corniche\nTel 809 5541\n\n22/01/2025  15:32\nReceipt #79898\n\nNotebook  EGP 7.40\nCroissant  EGP 6.15\n\nTOTAL  EGP 13.55\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_004.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "City Pharmacy",
+   "date": "2025-09-25",
+   "total": 30.88,
+   "currency": "USD",
+   "payment_method": "Cash"
+  },
+  "text": "City Pharmacy\n48 Harbour Street\nTel 317 5960\n\n25/09/2025  20:07\nReceipt #30243\n\nBread  $10.32\nWater 1.5L  $5.87\nPainkillers  $6.14\nCroissant  $8.55\n\nTOTAL  $30.88\nPaid by: Cash\nThank you for your visit!"
+ },
+ "receipt_005.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Green Basket Grocery",
+   "date": "2025-05-10",
+   "total": 12.7,
+   "currency": "USD",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "Green Basket Grocery\n230 Nile Corniche\nTel 265 8070\n\n10/05/2025  16:25\nReceipt #54448\n\nNotebook  $3.81\nCroissant  $5.68\nNotebook  $3.21\n\nTOTAL  $12.70\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_006.jpg": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "City Pharmacy",
+   "date": "2025-07-02",
+   "total": 25.79,
+   "currency": "USD",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "City Pharmacy\n5 Industrial Park\nTel 624 2053\n\n02/07/2025  09:58\nReceipt #39957\n\nCroissant  $9.08\nCappuccino  $5.05\nNotebook  $6.12\nCappuccino  $5.54\n\nTOTAL  $25.79\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_007.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Harbor Coffee Roasters",
+   "date": "2025-05-16",
+   "total": 31.22,
+   "currency": "EUR",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "Harbor Coffee Roasters\n66 Tahrir Street\nTel 817 6358\n\n16/05/2025  09:17\nReceipt #17540\n\nCappuccino  €11.01\nWater 1.5L  €4.34\nWater 1.5L  €10.11\nMilk 1L  €5.76\n\nTOTAL  €31.22\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_008.jpg": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Corner Market",
+   "date": "2025-02-07",
+   "total": 19.0,
+   "currency": "GBP",
+   "payment_method": "Cash"
+  },
+  "text": "Corner Market\n18 Mill Lane\nTel 374 3117\n\n07/02/2025  08:33\nReceipt #41252\n\nCappuccino  £8.16\nMilk 1L  £2.38\nBread  £2.20\nCroissant  £6.26\n\nTOTAL  £19.00\nPaid by: Cash\nThank you for your visit!"
+ },
+ "receipt_009.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Harbor Coffee Roasters",
+   "date": "2025-05-15",
+   "total": 11.72,
+   "currency": "USD",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "Harbor Coffee Roasters\n230 Nile Corniche\nTel 396 8302\n\n15/05/2025  16:43\nReceipt #33317\n\nWater 1.5L  $3.62\nMilk 1L  $8.10\n\nTOTAL  $11.72\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_010.pdf": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Green Basket Grocery",
+   "date": "2025-01-10",
+   "total": 28.28,
+   "currency": "EGP",
+   "payment_method": "Mobile wallet"
+  },
+  "text": "Green Basket Grocery\n18 Mill Lane\nTel 772 9110\n\n10/01/2025  16:53\nReceipt #61522\n\nCappuccino  EGP 1.66\nBread  EGP 6.90\nBread  EGP 11.31\nCroissant  EGP 8.41\n\nTOTAL  EGP 28.28\nPaid by: Mobile wallet\nThank you for your visit!"
+ },
+ "receipt_011.jpg": {
+  "doc_type": "receipt",
+  "fields": {
+   "merchant": "Nile Bakery",
+   "date": "2025-04-21",
+   "total": 21.15,
+   "currency": "EGP",
+   "payment_method": "Card"
+  },
+  "text": "Nile Bakery\n12 Garden Road\nTel 172 5187\n\n21/04/2025  14:10\nReceipt #17261\n\nApples 1kg  EGP 3.59\nWater 1.5L  EGP 5.75\nApples 1kg  EGP 11.81\n\nTOTAL  EGP 21.15\nPaid by: Card\nThank you for your visit!"
+ },
+ "purchase_order_000.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-10474",
+   "order_date": "2025-09-17",
+   "supplier": "Atlas Engineering BV",
+   "buyer": "Bluefield Analytics GmbH",
+   "delivery_date": "2025-10-12",
+   "total": 3261.0,
+   "currency": "GBP"
+  },
+  "text": "Bluefield Analytics GmbH\nPURCHASE ORDER\nPO number: PO-10474\nOrder date: 17/09/2025\nSupplier: Atlas Engineering BV\nRequested delivery: 12/10/2025\n\nItem | Qty | Unit price\nPrinter paper A4, 5 reams | 6 | £18.50\nDelivery and handling | 9 | £35.00\nOffice chair, ergonomic | 15 | £189.00\n\nOrder total: £3,261.00\nApproved by: Sofia Rossi\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_001.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-60020",
+   "order_date": "2025-05-06",
+   "supplier": "Nile Valley Trading",
+   "buyer": "Harbor Coffee Roasters",
+   "delivery_date": "2025-05-15",
+   "total": 2101.0,
+   "currency": "EGP"
+  },
+  "text": "Harbor Coffee Roasters\nPURCHASE ORDER\nPO number: PO-60020\nOrder date: 06 May 2025\nSupplier: Nile Valley Trading\nRequested delivery: 15 May 2025\n\nItem | Qty | Unit price\nCoffee beans 1 kg | 1 | EGP 22.00\nOffice chair, ergonomic | 11 | EGP 189.00\n\nOrder total: EGP 2,101.00\nApproved by: Omar Farouk\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_002.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-28856",
+   "order_date": "2025-05-08",
+   "supplier": "Lumen Health Clinic",
+   "buyer": "Delta Print Works",
+   "delivery_date": "2025-06-16",
+   "total": 720.0,
+   "currency": "USD"
+  },
+  "text": "Delta Print Works\nPURCHASE ORDER\nPO number: PO-28856\nOrder date: 2025-05-08\nSupplier: Lumen Health Clinic\nRequested delivery: 2025-06-16\n\nItem | Qty | Unit price\nNetwork switch 24-port | 3 | $240.00\n\nOrder total: $720.00\nApproved by: Nour El-Sayed\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_003.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-96185",
+   "order_date": "2025-01-12",
+   "supplier": "Northwind Supplies Ltd",
+   "buyer": "Riverbend Catering Co",
+   "delivery_date": "2025-02-07",
+   "total": 1161.75,
+   "currency": "GBP"
+  },
+  "text": "Riverbend Catering Co\nPURCHASE ORDER\nPO number: PO-96185\nOrder date: 12 January 2025\nSupplier: Northwind Supplies Ltd\nRequested delivery: 07 February 2025\n\nItem | Qty | Unit price\nToner cartridge black | 17 | £64.00\nSafety helmets | 5 | £14.75\n\nOrder total: £1,161.75\nApproved by: Lucas Martin\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_004.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-92225",
+   "order_date": "2025-03-18",
+   "supplier": "Harbor Coffee Roasters",
+   "buyer": "Pinecrest Software Inc",
+   "delivery_date": "2025-04-12",
+   "total": 20400.0,
+   "currency": "GBP"
+  },
+  "text": "Pinecrest Software Inc\nPURCHASE ORDER\nPO number: PO-92225\nOrder date: 18/03/2025\nSupplier: Harbor Coffee Roasters\nRequested delivery: 12/04/2025\n\nItem | Qty | Unit price\nSoftware licence (annual) | 17 | £1,200.00\n\nOrder total: £20,400.00\nApproved by: Nour El-Sayed\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_005.jpg": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-93508",
+   "order_date": "2025-09-26",
+   "supplier": "Summit Office Furniture",
+   "buyer": "Nile Valley Trading",
+   "delivery_date": "2025-11-04",
+   "total": 220.5,
+   "currency": "USD"
+  },
+  "text": "Nile Valley Trading\nPURCHASE ORDER\nPO number: PO-93508\nOrder date: 2025-09-26\nSupplier: Summit Office Furniture\nRequested delivery: 2025-11-04\n\nItem | Qty | Unit price\nToner cartridge black | 2 | $64.00\nPrinter paper A4, 5 reams | 5 | $18.50\n\nOrder total: $220.50\nApproved by: Daniel Okafor\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_006.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-19189",
+   "order_date": "2025-10-13",
+   "supplier": "Pinecrest Software Inc",
+   "buyer": "Bluefield Analytics GmbH",
+   "delivery_date": "2025-10-23",
+   "total": 3635.0,
+   "currency": "GBP"
+  },
+  "text": "Bluefield Analytics GmbH\nPURCHASE ORDER\nPO number: PO-19189\nOrder date: 2025-10-13\nSupplier: Pinecrest Software Inc\nRequested delivery: 2025-10-23\n\nItem | Qty | Unit price\nDelivery and handling | 1 | £35.00\nNetwork switch 24-port | 15 | £240.00\n\nOrder total: £3,635.00\nApproved by: Aisha Rahman\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_007.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-20058",
+   "order_date": "2025-08-31",
+   "supplier": "Bluefield Analytics GmbH",
+   "buyer": "Summit Office Furniture",
+   "delivery_date": "2025-09-23",
+   "total": 25955.0,
+   "currency": "EUR"
+  },
+  "text": "Summit Office Furniture\nPURCHASE ORDER\nPO number: PO-20058\nOrder date: 2025-08-31\nSupplier: Bluefield Analytics GmbH\nRequested delivery: 2025-09-23\n\nItem | Qty | Unit price\nData analysis consulting (hour) | 15 | €95.00\nSoftware licence (annual) | 16 | €1,200.00\nCatering for 20 people | 13 | €410.00\n\nOrder total: €25,955.00\nApproved by: Peter Novak\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_008.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-84417",
+   "order_date": "2025-11-12",
+   "supplier": "Lumen Health Clinic",
+   "buyer": "Atlas Engineering BV",
+   "delivery_date": "2025-12-01",
+   "total": 5020.0,
+   "currency": "EUR"
+  },
+  "text": "Atlas Engineering BV\nPURCHASE ORDER\nPO number: PO-84417\nOrder date: 2025-11-12\nSupplier: Lumen Health Clinic\nRequested delivery: 2025-12-01\n\nItem | Qty | Unit price\nCoffee beans 1 kg | 10 | €22.00\nNetwork switch 24-port | 20 | €240.00\n\nOrder total: €5,020.00\nApproved by: Laura Bennett\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_009.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-47426",
+   "order_date": "2025-09-06",
+   "supplier": "Delta Print Works",
+   "buyer": "Northwind Supplies Ltd",
+   "delivery_date": "2025-09-30",
+   "total": 4695.0,
+   "currency": "EUR"
+  },
+  "text": "Northwind Supplies Ltd\nPURCHASE ORDER\nPO number: PO-47426\nOrder date: 2025-09-06\nSupplier: Delta Print Works\nRequested delivery: 2025-09-30\n\nItem | Qty | Unit price\nCatering for 20 people | 10 | €410.00\nDelivery and handling | 17 | €35.00\n\nOrder total: €4,695.00\nApproved by: Peter Novak\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_010.jpg": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-47956",
+   "order_date": "2025-10-09",
+   "supplier": "Nile Valley Trading",
+   "buyer": "Delta Print Works",
+   "delivery_date": "2025-10-28",
+   "total": 35.0,
+   "currency": "EUR"
+  },
+  "text": "Delta Print Works\nPURCHASE ORDER\nPO number: PO-47956\nOrder date: 09 October 2025\nSupplier: Nile Valley Trading\nRequested delivery: 28 October 2025\n\nItem | Qty | Unit price\nDelivery and handling | 1 | €35.00\n\nOrder total: €35.00\nApproved by: Peter Novak\nPlease quote the PO number on your invoice."
+ },
+ "purchase_order_011.pdf": {
+  "doc_type": "purchase_order",
+  "fields": {
+   "po_number": "PO-78690",
+   "order_date": "2025-05-18",
+   "supplier": "Summit Office Furniture",
+   "buyer": "Bluefield Analytics GmbH",
+   "delivery_date": "2025-06-18",
+   "total": 265.75,
+   "currency": "GBP"
+  },
+  "text": "Bluefield Analytics GmbH\nPURCHASE ORDER\nPO number: PO-78690\nOrder date: 18/05/2025\nSupplier: Summit Office Furniture\nRequested delivery: 18/06/2025\n\nItem | Qty | Unit price\nToner cartridge black | 3 | £64.00\nSafety helmets | 5 | £14.75\n\nOrder total: £265.75\nApproved by: Sofia Rossi\nPlease quote the PO number on your invoice."
+ },
+ "contract_000.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Supply Agreement",
+   "party_a": "Harbor Coffee Roasters",
+   "party_b": "Cedar & Stone Builders",
+   "effective_date": "2025-02-27",
+   "term_months": 24,
+   "notice_days": 30,
+   "monthly_fee": 36000.0,
+   "currency": "GBP",
+   "governing_law": "the laws of the Netherlands",
+   "auto_renewal": true,
+   "signatories": [
+    "Mariam Hassan",
+    "Laura Bennett"
+   ]
+  },
+  "text": "SUPPLY AGREEMENT\n\nThis Supply Agreement (the \"Agreement\") is entered into on 27 February 2025 (the \"Effective Date\")\nbetween Harbor Coffee Roasters (the \"Provider\") and Cedar & Stone Builders (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 24 months.\n   It renews automatically for further 12-month periods unless either party gives notice.\n3. Fees. The Client shall pay £36,000.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 30 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of the Netherlands.\n\nSigned for the Provider: Mariam Hassan\nSigned for the Client: Laura Bennett"
+ },
+ "contract_001.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Software Licence Agreement",
+   "party_a": "Delta Print Works",
+   "party_b": "Atlas Engineering BV",
+   "effective_date": "2025-07-27",
+   "term_months": 24,
+   "notice_days": 90,
+   "monthly_fee": 4800.0,
+   "currency": "GBP",
+   "governing_law": "the laws of Germany",
+   "auto_renewal": true,
+   "signatories": [
+    "Nour El-Sayed",
+    "Daniel Okafor"
+   ]
+  },
+  "text": "SOFTWARE LICENCE AGREEMENT\n\nThis Software Licence Agreement (the \"Agreement\") is entered into on 27 July 2025 (the \"Effective Date\")\nbetween Delta Print Works (the \"Provider\") and Atlas Engineering BV (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 24 months.\n   It renews automatically for further 12-month periods unless either party gives notice.\n3. Fees. The Client shall pay £4,800.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 90 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of Germany.\n\nSigned for the Provider: Nour El-Sayed\nSigned for the Client: Daniel Okafor"
+ },
+ "contract_002.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Supply Agreement",
+   "party_a": "Harbor Coffee Roasters",
+   "party_b": "Northwind Supplies Ltd",
+   "effective_date": "2025-06-23",
+   "term_months": 36,
+   "notice_days": 30,
+   "monthly_fee": 4800.0,
+   "currency": "EUR",
+   "governing_law": "the laws of Germany",
+   "auto_renewal": true,
+   "signatories": [
+    "Sofia Rossi",
+    "Daniel Okafor"
+   ]
+  },
+  "text": "SUPPLY AGREEMENT\n\nThis Supply Agreement (the \"Agreement\") is entered into on 23 June 2025 (the \"Effective Date\")\nbetween Harbor Coffee Roasters (the \"Provider\") and Northwind Supplies Ltd (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 36 months.\n   It renews automatically for further 12-month periods unless either party gives notice.\n3. Fees. The Client shall pay €4,800.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 30 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of Germany.\n\nSigned for the Provider: Sofia Rossi\nSigned for the Client: Daniel Okafor"
+ },
+ "contract_003.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Service Agreement",
+   "party_a": "Pinecrest Software Inc",
+   "party_b": "Riverbend Catering Co",
+   "effective_date": "2025-07-04",
+   "term_months": 36,
+   "notice_days": 60,
+   "monthly_fee": 2500.0,
+   "currency": "EGP",
+   "governing_law": "the laws of England and Wales",
+   "auto_renewal": false,
+   "signatories": [
+    "Mariam Hassan",
+    "Sofia Rossi"
+   ]
+  },
+  "text": "SERVICE AGREEMENT\n\nThis Service Agreement (the \"Agreement\") is entered into on 04 July 2025 (the \"Effective Date\")\nbetween Pinecrest Software Inc (the \"Provider\") and Riverbend Catering Co (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 36 months.\n   It ends at the end of the term unless the parties agree in writing to extend it.\n3. Fees. The Client shall pay EGP 2,500.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 60 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of England and Wales.\n\nSigned for the Provider: Mariam Hassan\nSigned for the Client: Sofia Rossi"
+ },
+ "contract_004.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Supply Agreement",
+   "party_a": "Cedar & Stone Builders",
+   "party_b": "Orbit Logistics SARL",
+   "effective_date": "2025-08-12",
+   "term_months": 24,
+   "notice_days": 30,
+   "monthly_fee": 12000.0,
+   "currency": "GBP",
+   "governing_law": "the laws of England and Wales",
+   "auto_renewal": false,
+   "signatories": [
+    "Nour El-Sayed",
+    "Aisha Rahman"
+   ]
+  },
+  "text": "SUPPLY AGREEMENT\n\nThis Supply Agreement (the \"Agreement\") is entered into on 12 August 2025 (the \"Effective Date\")\nbetween Cedar & Stone Builders (the \"Provider\") and Orbit Logistics SARL (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 24 months.\n   It ends at the end of the term unless the parties agree in writing to extend it.\n3. Fees. The Client shall pay £12,000.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 30 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of England and Wales.\n\nSigned for the Provider: Nour El-Sayed\nSigned for the Client: Aisha Rahman"
+ },
+ "contract_005.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Service Agreement",
+   "party_a": "Nile Valley Trading",
+   "party_b": "Bluefield Analytics GmbH",
+   "effective_date": "2025-07-30",
+   "term_months": 36,
+   "notice_days": 90,
+   "monthly_fee": 4800.0,
+   "currency": "EGP",
+   "governing_law": "the laws of the Netherlands",
+   "auto_renewal": true,
+   "signatories": [
+    "Mariam Hassan",
+    "Aisha Rahman"
+   ]
+  },
+  "text": "SERVICE AGREEMENT\n\nThis Service Agreement (the \"Agreement\") is entered into on 30 July 2025 (the \"Effective Date\")\nbetween Nile Valley Trading (the \"Provider\") and Bluefield Analytics GmbH (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 36 months.\n   It renews automatically for further 12-month periods unless either party gives notice.\n3. Fees. The Client shall pay EGP 4,800.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 90 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of the Netherlands.\n\nSigned for the Provider: Mariam Hassan\nSigned for the Client: Aisha Rahman"
+ },
+ "contract_006.jpg": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Supply Agreement",
+   "party_a": "Delta Print Works",
+   "party_b": "Pinecrest Software Inc",
+   "effective_date": "2025-05-25",
+   "term_months": 24,
+   "notice_days": 60,
+   "monthly_fee": 12000.0,
+   "currency": "GBP",
+   "governing_law": "Egyptian law",
+   "auto_renewal": false,
+   "signatories": [
+    "Sofia Rossi",
+    "Peter Novak"
+   ]
+  },
+  "text": "SUPPLY AGREEMENT\n\nThis Supply Agreement (the \"Agreement\") is entered into on 25 May 2025 (the \"Effective Date\")\nbetween Delta Print Works (the \"Provider\") and Pinecrest Software Inc (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 24 months.\n   It ends at the end of the term unless the parties agree in writing to extend it.\n3. Fees. The Client shall pay £12,000.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 60 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by Egyptian law.\n\nSigned for the Provider: Sofia Rossi\nSigned for the Client: Peter Novak"
+ },
+ "contract_007.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Consulting Agreement",
+   "party_a": "Pinecrest Software Inc",
+   "party_b": "Bluefield Analytics GmbH",
+   "effective_date": "2025-11-26",
+   "term_months": 12,
+   "notice_days": 30,
+   "monthly_fee": 4800.0,
+   "currency": "GBP",
+   "governing_law": "Egyptian law",
+   "auto_renewal": false,
+   "signatories": [
+    "Peter Novak",
+    "Daniel Okafor"
+   ]
+  },
+  "text": "CONSULTING AGREEMENT\n\nThis Consulting Agreement (the \"Agreement\") is entered into on 26 November 2025 (the \"Effective Date\")\nbetween Pinecrest Software Inc (the \"Provider\") and Bluefield Analytics GmbH (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 12 months.\n   It ends at the end of the term unless the parties agree in writing to extend it.\n3. Fees. The Client shall pay £4,800.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 30 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by Egyptian law.\n\nSigned for the Provider: Peter Novak\nSigned for the Client: Daniel Okafor"
+ },
+ "contract_008.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Consulting Agreement",
+   "party_a": "Delta Print Works",
+   "party_b": "Pinecrest Software Inc",
+   "effective_date": "2025-10-08",
+   "term_months": 12,
+   "notice_days": 30,
+   "monthly_fee": 2500.0,
+   "currency": "USD",
+   "governing_law": "the laws of Germany",
+   "auto_renewal": true,
+   "signatories": [
+    "Aisha Rahman",
+    "Omar Farouk"
+   ]
+  },
+  "text": "CONSULTING AGREEMENT\n\nThis Consulting Agreement (the \"Agreement\") is entered into on 08 October 2025 (the \"Effective Date\")\nbetween Delta Print Works (the \"Provider\") and Pinecrest Software Inc (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 12 months.\n   It renews automatically for further 12-month periods unless either party gives notice.\n3. Fees. The Client shall pay $2,500.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 30 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of Germany.\n\nSigned for the Provider: Aisha Rahman\nSigned for the Client: Omar Farouk"
+ },
+ "contract_009.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Consulting Agreement",
+   "party_a": "Harbor Coffee Roasters",
+   "party_b": "Lumen Health Clinic",
+   "effective_date": "2025-01-11",
+   "term_months": 36,
+   "notice_days": 60,
+   "monthly_fee": 36000.0,
+   "currency": "USD",
+   "governing_law": "the laws of the Netherlands",
+   "auto_renewal": false,
+   "signatories": [
+    "Sofia Rossi",
+    "Daniel Okafor"
+   ]
+  },
+  "text": "CONSULTING AGREEMENT\n\nThis Consulting Agreement (the \"Agreement\") is entered into on 11 January 2025 (the \"Effective Date\")\nbetween Harbor Coffee Roasters (the \"Provider\") and Lumen Health Clinic (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 36 months.\n   It ends at the end of the term unless the parties agree in writing to extend it.\n3. Fees. The Client shall pay $36,000.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 60 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of the Netherlands.\n\nSigned for the Provider: Sofia Rossi\nSigned for the Client: Daniel Okafor"
+ },
+ "contract_010.jpg": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Supply Agreement",
+   "party_a": "Delta Print Works",
+   "party_b": "Lumen Health Clinic",
+   "effective_date": "2025-03-06",
+   "term_months": 12,
+   "notice_days": 30,
+   "monthly_fee": 12000.0,
+   "currency": "USD",
+   "governing_law": "the laws of the Netherlands",
+   "auto_renewal": true,
+   "signatories": [
+    "Nour El-Sayed",
+    "Peter Novak"
+   ]
+  },
+  "text": "SUPPLY AGREEMENT\n\nThis Supply Agreement (the \"Agreement\") is entered into on 06 March 2025 (the \"Effective Date\")\nbetween Delta Print Works (the \"Provider\") and Lumen Health Clinic (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 12 months.\n   It renews automatically for further 12-month periods unless either party gives notice.\n3. Fees. The Client shall pay $12,000.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 30 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of the Netherlands.\n\nSigned for the Provider: Nour El-Sayed\nSigned for the Client: Peter Novak"
+ },
+ "contract_011.pdf": {
+  "doc_type": "contract",
+  "fields": {
+   "title": "Consulting Agreement",
+   "party_a": "Lumen Health Clinic",
+   "party_b": "Northwind Supplies Ltd",
+   "effective_date": "2025-01-17",
+   "term_months": 36,
+   "notice_days": 90,
+   "monthly_fee": 36000.0,
+   "currency": "GBP",
+   "governing_law": "the laws of England and Wales",
+   "auto_renewal": false,
+   "signatories": [
+    "Omar Farouk",
+    "Nour El-Sayed"
+   ]
+  },
+  "text": "CONSULTING AGREEMENT\n\nThis Consulting Agreement (the \"Agreement\") is entered into on 17 January 2025 (the \"Effective Date\")\nbetween Lumen Health Clinic (the \"Provider\") and Northwind Supplies Ltd (the \"Client\").\n\n1. Services. The Provider shall deliver the services described in Schedule A.\n2. Term. This Agreement starts on the Effective Date and continues for 36 months.\n   It ends at the end of the term unless the parties agree in writing to extend it.\n3. Fees. The Client shall pay £36,000.00 per month, within 30 days of each invoice.\n4. Termination. Either party may terminate this Agreement with 90 days' written notice.\n5. Confidentiality. Each party shall keep the other party's confidential information secret.\n6. Limitation of liability. Neither party is liable for indirect or consequential loss.\n7. Governing law. This Agreement is governed by the laws of England and Wales.\n\nSigned for the Provider: Omar Farouk\nSigned for the Client: Nour El-Sayed"
+ },
+ "letter_000.jpg": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-05-08",
+   "sender": "Aisha Rahman",
+   "recipient": "Peter Novak"
+  },
+  "text": "Delta Print Works\n230 Nile Corniche, Berlin\n\n08 May 2025\n\nDear Peter Novak,\n\nI am writing to you about the change to our opening hours.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nAisha Rahman"
+ },
+ "letter_001.jpg": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-02-25",
+   "sender": "Laura Bennett",
+   "recipient": "Aisha Rahman"
+  },
+  "text": "Atlas Engineering BV\n48 Harbour Street, Cairo\n\n25 February 2025\n\nDear Aisha Rahman,\n\nI am writing to you about the delay in your order.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nLaura Bennett"
+ },
+ "letter_002.pdf": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-10-19",
+   "sender": "Mariam Hassan",
+   "recipient": "Laura Bennett"
+  },
+  "text": "Orbit Logistics SARL\n5 Industrial Park, Berlin\n\n19 October 2025\n\nDear Laura Bennett,\n\nI am writing to you about the change to our opening hours.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nMariam Hassan"
+ },
+ "letter_003.pdf": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-08-12",
+   "sender": "Sofia Rossi",
+   "recipient": "Aisha Rahman"
+  },
+  "text": "Atlas Engineering BV\n48 Harbour Street, Alexandria\n\n12 August 2025\n\nDear Aisha Rahman,\n\nI am writing to you about the change to our opening hours.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nSofia Rossi"
+ },
+ "letter_004.jpg": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-04-09",
+   "sender": "Sofia Rossi",
+   "recipient": "Aisha Rahman"
+  },
+  "text": "Riverbend Catering Co\n5 Industrial Park, Lyon\n\n09 April 2025\n\nDear Aisha Rahman,\n\nI am writing to you about the delay in your order.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nSofia Rossi"
+ },
+ "letter_005.pdf": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-10-03",
+   "sender": "Lucas Martin",
+   "recipient": "Mariam Hassan"
+  },
+  "text": "Northwind Supplies Ltd\n66 Tahrir Street, Rotterdam\n\n03 October 2025\n\nDear Mariam Hassan,\n\nI am writing to you about the community event next month.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nLucas Martin"
+ },
+ "letter_006.jpg": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-09-27",
+   "sender": "Daniel Okafor",
+   "recipient": "Kenji Sato"
+  },
+  "text": "Delta Print Works\n230 Nile Corniche, Cairo\n\n27 September 2025\n\nDear Kenji Sato,\n\nI am writing to you about your recent job application.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nDaniel Okafor"
+ },
+ "letter_007.pdf": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-01-12",
+   "sender": "Nour El-Sayed",
+   "recipient": "Sofia Rossi"
+  },
+  "text": "Northwind Supplies Ltd\n66 Tahrir Street, Giza\n\n12 January 2025\n\nDear Sofia Rossi,\n\nI am writing to you about your recent job application.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nNour El-Sayed"
+ },
+ "letter_008.pdf": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-08-06",
+   "sender": "Omar Farouk",
+   "recipient": "Sofia Rossi"
+  },
+  "text": "Orbit Logistics SARL\n230 Nile Corniche, Milan\n\n06 August 2025\n\nDear Sofia Rossi,\n\nI am writing to you about the community event next month.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nOmar Farouk"
+ },
+ "letter_009.jpg": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-08-04",
+   "sender": "Mariam Hassan",
+   "recipient": "Daniel Okafor"
+  },
+  "text": "Nile Valley Trading\n18 Mill Lane, Lyon\n\n04 August 2025\n\nDear Daniel Okafor,\n\nI am writing to you about the community event next month.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nMariam Hassan"
+ },
+ "letter_010.pdf": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-09-16",
+   "sender": "Mariam Hassan",
+   "recipient": "Sofia Rossi"
+  },
+  "text": "Nile Valley Trading\n230 Nile Corniche, Milan\n\n16 September 2025\n\nDear Sofia Rossi,\n\nI am writing to you about the change to our opening hours.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nMariam Hassan"
+ },
+ "letter_011.jpg": {
+  "doc_type": "letter",
+  "fields": {
+   "date": "2025-04-29",
+   "sender": "Kenji Sato",
+   "recipient": "Sofia Rossi"
+  },
+  "text": "Orbit Logistics SARL\n230 Nile Corniche, Rotterdam\n\n29 April 2025\n\nDear Sofia Rossi,\n\nI am writing to you about the delay in your order.\nWe wanted to let you know in good time and thank you for your patience while we sort out the details.\nIf you have any questions, please reply to this letter or call our office.\n\nKind regards,\nKenji Sato"
+ }
+}
