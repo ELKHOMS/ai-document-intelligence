@@ -9,7 +9,7 @@ that the numbers add up, writes a short summary, and stores everything in a sear
 about goes to a **review queue** where a person corrects it, and every correction is kept in an audit trail. Results
 export to CSV and Excel.
 
-**Live demo:** _added after deployment_
+**Live demo:** https://elkhoms-docintel.streamlit.app
 
 ![Process a document](docs/screenshots/01_process.jpg)
 
